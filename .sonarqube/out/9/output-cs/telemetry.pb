@@ -1,0 +1,1 @@
+vR`/home/j/Writing/Survey refatora√ß√£o/AspNetCore-DDD/Src/DDD.Services.Api/DDD.Services.Api.csproj¢net8.0ÚCSharp12

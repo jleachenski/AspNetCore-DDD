@@ -1,0 +1,1 @@
+äRt/home/j/Writing/Survey refatora√ß√£o/AspNetCore-DDD/Src/DDD.Infra.CrossCutting.Bus/DDD.Infra.CrossCutting.Bus.csproj¢net8.0ÚCSharp12

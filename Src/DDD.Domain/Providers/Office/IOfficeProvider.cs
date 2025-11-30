@@ -1,5 +1,3 @@
-using System.Collections.Generic;
-
 namespace DDD.Domain.Providers.Office;
 
 public interface IOfficeProvider

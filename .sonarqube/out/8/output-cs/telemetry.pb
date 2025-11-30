@@ -1,0 +1,1 @@
+äRt/home/j/Writing/Survey refatora√ß√£o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/DDD.Application.UnitTests.csproj¢net8.0ÚCSharp12

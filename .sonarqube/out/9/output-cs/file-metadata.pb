@@ -1,0 +1,22 @@
+�
+�/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/obj/Debug/net8.0/DDD.Services.Api.MvcApplicationPartsAssemblyInfo.csutf-8�
+z/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/obj/Debug/net8.0/DDD.Services.Api.AssemblyInfo.csutf-8�
+�/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/obj/Debug/net8.0/.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8�
+|/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/obj/Debug/net8.0/DDD.Services.Api.GlobalUsings.g.csutf-8w
+n/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/SwaggerExtension.csutf-8w
+n/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/SignalRExtension.csutf-8w
+n/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/QuartzExtensions.csutf-8t
+k/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/HttpExtension.csutf-8{
+r/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/HealthCheckExtension.csutf-8w
+n/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/HashingExtension.csutf-8}
+t/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/ErrorHandlingExtension.csutf-8x
+o/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/DatabaseExtension.csutf-8t
+k/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/StartupExtensions/AuthExtension.csutf-8\
+S/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Program.csutf-8u
+l/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Controllers/v2/AccountController.csutf-8v
+m/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Controllers/v1/CustomerController.csutf-8r
+i/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Controllers/v1/RoleController.csutf-8u
+l/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Controllers/v1/AccountController.csutf-8n
+e/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Controllers/ApiController.csutf-8s
+j/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Configurations/AutoMapperSetup.csutf-8~
+u/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Services.Api/Configurations/AddRequiredHeaderParameter.csutf-8

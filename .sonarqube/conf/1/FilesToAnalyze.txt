@@ -1,0 +1,13 @@
+﻿/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Bus/IMediatorHandler.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Commands/Command.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Events/Event.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Events/IEventStore.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Events/IHandler.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Events/Message.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Events/StoredEvent.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Models/Entity.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Models/EntityAudit.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Models/ValueObject.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Notifications/DomainNotification.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain.Core/Notifications/DomainNotificationHandler.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/.editorconfig

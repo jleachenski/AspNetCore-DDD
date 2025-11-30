@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>DDD.Infra.CrossCutting.Bus</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Product</ProjectType>
+  <ProjectGuid>71d9ce3e-cb3e-4dbf-b0a2-49bd397682b5</ProjectGuid>
+  <FullPath>/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.CrossCutting.Bus/DDD.Infra.CrossCutting.Bus.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/conf/2/FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/2/Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/2</Property>
+    <Property Name="sonar.cs.scanner.telemetry">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/2/Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net8.0</TargetFramework>
+</ProjectInfo>

@@ -1,0 +1,1 @@
+îR~/home/j/Writing/Survey refatora√ß√£o/AspNetCore-DDD/Src/DDD.Infra.CrossCutting.Identity/DDD.Infra.CrossCutting.Identity.csproj¢net8.0ÚCSharp12

@@ -1,0 +1,20 @@
+�
+v/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/obj/Debug/net8.0/DDD.Infra.Data.AssemblyInfo.csutf-8�
+�/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/obj/Debug/net8.0/.NETCoreApp,Version=v8.0.AssemblyAttributes.csutf-8�
+x/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/obj/Debug/net8.0/DDD.Infra.Data.GlobalUsings.g.csutf-8a
+X/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/UoW/UnitOfWork.csutf-8t
+k/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/SpecificationEvaluator.csutf-8h
+_/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/Repository.csutf-8�
+x/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/EventSourcing/IEventStoreRepository.csutf-8�
+z/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/EventSourcing/EventStoreSQLRepository.csutf-8p
+g/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/CustomerRepository.csutf-8�
+�/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/EventStoreSQL/EventStoreSQLContextModelSnapshot.csutf-8�
+y/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/EventStoreSQL/20161213130520_Initial.csutf-8
+v/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/ApplicationDbContextModelSnapshot.csutf-8t
+k/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/20161213130431_Initial.csutf-8j
+a/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Mappings/StoredEventMap.csutf-8g
+^/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Mappings/CustomerMap.csutf-8n
+e/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Generic/OfficeInfraProvider.csutf-8n
+e/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/EventSourcing/SqlEventStore.csutf-8o
+f/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Context/EventStoreSQLContext.csutf-8o
+f/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Context/ApplicationDbContext.csutf-8

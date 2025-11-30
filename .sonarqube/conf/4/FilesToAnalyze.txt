@@ -1,0 +1,17 @@
+﻿/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Context/ApplicationDbContext.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Context/EventStoreSQLContext.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/EventSourcing/SqlEventStore.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Generic/OfficeInfraProvider.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Mappings/CustomerMap.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Mappings/StoredEventMap.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/20161213130431_Initial.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/ApplicationDbContextModelSnapshot.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/EventStoreSQL/20161213130520_Initial.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Migrations/EventStoreSQL/EventStoreSQLContextModelSnapshot.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/CustomerRepository.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/EventSourcing/EventStoreSQLRepository.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/EventSourcing/IEventStoreRepository.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/Repository.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/Repository/SpecificationEvaluator.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.Data/UoW/UnitOfWork.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/.editorconfig

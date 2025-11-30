@@ -1,0 +1,212 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Microsoft (R) Visual C# Compiler",
+        "version": "4.8.0.0",
+        "fileVersion": "4.8.0-7.25056.18 (a77b6e41)",
+        "semanticVersion": "4.8.0",
+        "language": "en-US"
+      },
+      "results": [
+        {
+          "ruleId": "SA1009",
+          "level": "warning",
+          "message": "Closing parenthesis should not be preceded by a space",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 17,
+                  "endLine": 24,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "action": "remove",
+              "layout": "preserve",
+              "location": "preceding"
+            }
+          }
+        },
+        {
+          "ruleId": "SA1210",
+          "level": "warning",
+          "message": "Using directives should be ordered alphabetically by the namespaces",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 2,
+                  "startColumn": 1,
+                  "endLine": 2,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "SA1009",
+          "level": "warning",
+          "message": "Closing parenthesis should not be preceded by a space",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 13,
+                  "endLine": 39,
+                  "endColumn": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "action": "remove",
+              "layout": "pack",
+              "location": "preceding"
+            }
+          }
+        },
+        {
+          "ruleId": "SA1028",
+          "level": "warning",
+          "message": "Code should not contain trailing whitespace",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 26,
+                  "startColumn": 1,
+                  "endLine": 26,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "SA1111",
+          "level": "warning",
+          "message": "Closing parenthesis should be on line of last parameter",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 17,
+                  "endLine": 24,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "action": "remove",
+              "layout": "pack",
+              "location": "preceding"
+            }
+          }
+        },
+        {
+          "ruleId": "SA1111",
+          "level": "warning",
+          "message": "Closing parenthesis should be on line of last parameter",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///home/j/Writing/Survey%20refatora%C3%A7%C3%A3o/AspNetCore-DDD/Tests/DDD.Application.UnitTests/Services/ArchTest.cs",
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 13,
+                  "endLine": 39,
+                  "endColumn": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "action": "remove",
+              "layout": "pack",
+              "location": "preceding"
+            }
+          }
+        }
+      ],
+      "rules": {
+        "SA1009": {
+          "id": "SA1009",
+          "shortDescription": "Closing parenthesis should be spaced correctly",
+          "fullDescription": "A closing parenthesis within a C# statement is not spaced correctly.",
+          "defaultLevel": "warning",
+          "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1009.md",
+          "properties": {
+            "category": "StyleCop.CSharp.SpacingRules",
+            "isEnabledByDefault": true
+          }
+        },
+        "SA1028": {
+          "id": "SA1028",
+          "shortDescription": "Code should not contain trailing whitespace",
+          "fullDescription": "There should not be any whitespace at the end of a line of code.",
+          "defaultLevel": "warning",
+          "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1028.md",
+          "properties": {
+            "category": "StyleCop.CSharp.SpacingRules",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Unnecessary"
+            ]
+          }
+        },
+        "SA1111": {
+          "id": "SA1111",
+          "shortDescription": "Closing parenthesis should be on line of last parameter",
+          "fullDescription": "The closing parenthesis or bracket in a call to or declaration of a C# method/indexer/attribute/array/constructor/delegate is not placed on the same line as the last parameter.",
+          "defaultLevel": "warning",
+          "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1111.md",
+          "properties": {
+            "category": "StyleCop.CSharp.ReadabilityRules",
+            "isEnabledByDefault": true
+          }
+        },
+        "SA1210": {
+          "id": "SA1210",
+          "shortDescription": "Using directives should be ordered alphabetically by namespace",
+          "fullDescription": "The using directives within a C# code file are not sorted alphabetically by namespace.",
+          "defaultLevel": "warning",
+          "helpUri": "https://github.com/DotNetAnalyzers/StyleCopAnalyzers/blob/master/documentation/SA1210.md",
+          "properties": {
+            "category": "StyleCop.CSharp.OrderingRules",
+            "isEnabledByDefault": true
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+﻿/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Infra.CrossCutting.IoC/NativeInjectorBootStrapper.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/.editorconfig

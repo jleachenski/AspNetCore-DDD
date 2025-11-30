@@ -1,0 +1,5 @@
+﻿/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.CLI.Migration/Program.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.CLI.Migration/Scripts/001_Create_Table_Person.sql
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.CLI.Migration/Scripts/002_Drop_Table_Person.sql
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/.editorconfig
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.CLI.Migration/README.md

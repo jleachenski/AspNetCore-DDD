@@ -19,6 +19,7 @@ using DDD.Infra.CrossCutting.Identity.Authorization;
 using DDD.Infra.CrossCutting.Identity.Models;
 using DDD.Infra.CrossCutting.Identity.Services;
 using DDD.Infra.Data.EventSourcing;
+using DDD.Infra.Data.Generic;
 using DDD.Infra.Data.Repository;
 using DDD.Infra.Data.Repository.EventSourcing;
 using DDD.Infra.Data.UoW;
@@ -47,6 +48,10 @@ public class NativeInjectorBootStrapper
 
         // Application
         services.AddScoped<ICustomerAppService, CustomerAppService>();
+
+        // DI em .NET Core
+        services.AddScoped<IOfficeProvider, OfficeProvider>();
+        services.AddScoped<IOfficeInfraProvider, OfficeInfraProvider>();
 
         // Domain - Events
         services.AddScoped<INotificationHandler<DomainNotification>, DomainNotificationHandler>();

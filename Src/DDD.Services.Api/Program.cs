@@ -80,7 +80,6 @@ builder.Services.AddCustomizedSwagger(builder.Environment);
 // ----- Health check -----
 builder.Services.AddCustomizedHealthCheck(builder.Configuration, builder.Environment);
 // END: Custom services
-
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

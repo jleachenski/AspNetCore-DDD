@@ -1,0 +1,9 @@
+﻿/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/AutoMapper/AutoMapperConfig.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/AutoMapper/DomainToViewModelMappingProfile.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/AutoMapper/ViewModelToDomainMappingProfile.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/EventSourcedNormalizers/CustomerHistory.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/EventSourcedNormalizers/CustomerHistoryData.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/Interfaces/ICustomerAppService.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/Services/CustomerAppService.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Application/ViewModels/CustomerViewModel.cs
+/home/j/Writing/Survey refatoração/AspNetCore-DDD/.editorconfig

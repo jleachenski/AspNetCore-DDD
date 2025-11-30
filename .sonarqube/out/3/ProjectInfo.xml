@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonarsource.com/msbuild/integration/2015/1">
+  <ProjectName>DDD.Domain</ProjectName>
+  <ProjectLanguage>C#</ProjectLanguage>
+  <ProjectType>Product</ProjectType>
+  <ProjectGuid>0072d7c5-a494-4464-9b79-269e1d2ee214</ProjectGuid>
+  <FullPath>/home/j/Writing/Survey refatoração/AspNetCore-DDD/Src/DDD.Domain/DDD.Domain.csproj</FullPath>
+  <IsExcluded>false</IsExcluded>
+  <AnalysisResultFiles>
+    <AnalysisResultFile Id="FilesToAnalyze" Location="/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/conf/3/FilesToAnalyze.txt" />
+  </AnalysisResultFiles>
+  <AnalysisSettings>
+    <Property Name="sonar.cs.roslyn.reportFilePaths">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/3/Issues.json</Property>
+    <Property Name="sonar.cs.analyzer.projectOutPaths">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/3</Property>
+    <Property Name="sonar.cs.scanner.telemetry">/home/j/Writing/Survey refatoração/AspNetCore-DDD/.sonarqube/out/3/Telemetry.json</Property>
+  </AnalysisSettings>
+  <Configuration>Debug</Configuration>
+  <Platform>AnyCPU</Platform>
+  <TargetFramework>net8.0</TargetFramework>
+</ProjectInfo>
